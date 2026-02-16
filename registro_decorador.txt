@@ -1,0 +1,11 @@
+2025-05-16 13:00:03 - Se ejecuto la funcion: ingreso
+2025-05-16 13:00:27 - Se ejecuto la funcion: ingreso
+2025-05-16 13:00:30 - Se ejecuto la funcion: ingreso
+2025-05-16 13:01:20 - Se ejecuto la funcion: ingreso
+2025-05-16 13:01:27 - Se ejecuto la funcion: modificar
+2025-05-16 13:01:52 - Se ejecuto la funcion: modificar
+2025-05-16 13:02:29 - Se ejecuto la funcion: ingreso
+2025-05-16 13:02:59 - Se ejecuto la funcion: ingreso
+2025-05-16 13:03:26 - Se ejecuto la funcion: ingreso
+2025-05-16 13:03:39 - Se ejecuto la funcion: eliminar
+2025-05-16 13:03:55 - Se ejecuto la funcion: buscar
